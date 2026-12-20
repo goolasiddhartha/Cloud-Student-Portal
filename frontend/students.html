@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Records · Cloud Student Portal</title>
+  <link rel="stylesheet" href="/css/style.css"><script defer src="/js/main.js"></script><script defer src="/js/students.js"></script>
+</head>
+<body>
+  <header class="site-header"><div class="header-inner"><a class="brand" href="/"><span class="brand-mark">C</span><span>Cloud Student Portal<small>Cloud Technologies Lab 9</small></span></a><nav class="main-nav" aria-label="Main navigation"><a href="/">Home</a><a href="/register">Registration</a><a href="/students" aria-current="page">Records</a><a href="/calculator">Calculator</a><a href="/api">REST API</a></nav></div></header>
+  <main class="page-shell">
+    <section class="page-intro intro-row"><div><span class="eyebrow">MODULE 02</span><h1>Student Records</h1><p>Registered student records retrieved from the Flask REST API.</p></div><a class="button button-primary" href="/register">＋ Add student</a></section>
+    <section class="table-panel"><div class="table-heading"><div><h2>Registered students</h2><p id="record-count">Loading records…</p></div><span class="status-pill"><span></span> SQLite database</span></div>
+      <div id="records-message" class="inline-message" role="status" aria-live="polite"></div>
+      <div class="table-scroll"><table><thead><tr><th>ID</th><th>Student</th><th>Registration no.</th><th>Email address</th><th>Course</th></tr></thead><tbody id="student-rows"></tbody></table></div>
+      <div class="empty-state" id="empty-state" hidden><span class="empty-icon">▤</span><h3>No students yet</h3><p>Register the first student to see a record here.</p><a class="button button-primary" href="/register">Register a student</a></div>
+    </section>
+  </main>
+  <footer class="site-footer"><span>Cloud Student Portal</span><span>Built for Cloud Technologies Lab 9</span></footer>
+</body>
+</html>

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cloud Calculator · Cloud Student Portal</title>
+  <link rel="stylesheet" href="/css/style.css"><script defer src="/js/main.js"></script><script defer src="/js/calculator.js"></script>
+</head>
+<body>
+  <header class="site-header"><div class="header-inner"><a class="brand" href="/"><span class="brand-mark">C</span><span>Cloud Student Portal<small>Cloud Technologies Lab 9</small></span></a><nav class="main-nav" aria-label="Main navigation"><a href="/">Home</a><a href="/register">Registration</a><a href="/students">Records</a><a href="/calculator" aria-current="page">Calculator</a><a href="/api">REST API</a></nav></div></header>
+  <main class="page-shell">
+    <section class="page-intro"><span class="eyebrow">MODULE 03</span><h1>Cloud Calculator</h1><p>Choose an operation and let the Flask backend calculate the result.</p></section>
+    <section class="calculator-layout"><div class="form-panel calculator-panel"><div class="panel-heading"><span class="card-icon icon-violet">ƒx</span><div><h2>Enter a calculation</h2><p>Supports whole numbers and decimals.</p></div></div>
+      <div id="calculator-message" class="message-area" role="status" aria-live="polite"></div>
+      <form id="calculator-form" class="portal-form">
+        <label for="a">First number</label><input id="a" name="a" type="number" step="any" inputmode="decimal" placeholder="e.g. 24" required>
+        <label for="operation">Operation</label><select id="operation" name="operation" required><option value="add">Addition (+)</option><option value="subtract">Subtraction (−)</option><option value="multiply">Multiplication (×)</option><option value="divide">Division (÷)</option></select>
+        <label for="b">Second number</label><input id="b" name="b" type="number" step="any" inputmode="decimal" placeholder="e.g. 6" required>
+        <button class="button button-primary full-button" type="submit">Calculate result <span aria-hidden="true">→</span></button>
+      </form>
+    </div>
+    <aside class="result-panel" aria-live="polite"><span class="result-symbol" aria-hidden="true">=</span><span class="eyebrow">YOUR RESULT</span><h2 id="result-value" class="result-placeholder">Ready when you are</h2><p id="result-caption">Your calculation will appear here.</p><div class="result-foot"><span class="result-dot"></span> Server-side calculation</div></aside></section>
+  </main>
+  <footer class="site-footer"><span>Cloud Student Portal</span><span>Built for Cloud Technologies Lab 9</span></footer>
+</body>
+</html>

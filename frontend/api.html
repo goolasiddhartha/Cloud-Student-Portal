@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>REST API Tester · Cloud Student Portal</title>
+  <link rel="stylesheet" href="/css/style.css"><script defer src="/js/main.js"></script><script defer src="/js/api.js"></script>
+</head>
+<body>
+  <header class="site-header"><div class="header-inner"><a class="brand" href="/"><span class="brand-mark">C</span><span>Cloud Student Portal<small>Cloud Technologies Lab 9</small></span></a><nav class="main-nav" aria-label="Main navigation"><a href="/">Home</a><a href="/register">Registration</a><a href="/students">Records</a><a href="/calculator">Calculator</a><a href="/api" aria-current="page">REST API</a></nav></div></header>
+  <main class="page-shell">
+    <section class="page-intro"><span class="eyebrow">MODULE 04</span><h1>REST API Tester</h1><p>Send a request to the Flask API and inspect its HTTP status and JSON response.</p></section>
+    <section class="api-layout">
+      <div class="form-panel api-request"><div class="panel-heading"><span class="card-icon icon-amber">{ }</span><div><h2>Build a request</h2><p>Requests use this app's current domain.</p></div></div>
+        <form id="api-form" class="portal-form">
+          <label for="endpoint">API endpoint</label><select id="endpoint" name="endpoint"><option value="/api/students|GET">GET /api/students — List students</option><option value="/api/students|POST">POST /api/students — Create student</option><option value="/api/calculate|POST">POST /api/calculate — Calculate</option><option value="/health|GET">GET /health — Health check</option></select>
+          <label for="request-body">JSON request body</label><textarea id="request-body" rows="9" spellcheck="false" aria-describedby="body-help"></textarea><p class="field-help" id="body-help">GET requests do not send a request body. Choose an endpoint to load an example body.</p>
+          <button class="button button-primary" type="submit">Send request <span aria-hidden="true">→</span></button>
+        </form>
+      </div>
+      <div class="form-panel api-response"><div class="response-header"><div><h2>Response</h2><p>HTTP status and JSON data</p></div><span id="response-status" class="response-status">Not sent</span></div>
+        <div id="response-message" class="message-area" role="status" aria-live="polite"></div><pre id="response-body" class="response-body">Your response will appear here.</pre>
+      </div>
+    </section>
+    <section class="endpoint-list"><h2>Available endpoints</h2><div class="endpoint-row"><code>GET</code><span>/api/students</span><small>List all students</small></div><div class="endpoint-row"><code>POST</code><span>/api/students</span><small>Register a student</small></div><div class="endpoint-row"><code>POST</code><span>/api/calculate</span><small>Perform a calculation</small></div><div class="endpoint-row"><code>GET</code><span>/health</span><small>Check service status</small></div></section>
+  </main>
+  <footer class="site-footer"><span>Cloud Student Portal</span><span>Built for Cloud Technologies Lab 9</span></footer>
+</body>
+</html>

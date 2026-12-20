@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123c70">
+  <title>Cloud Student Portal · Lab 9</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <script defer src="/js/main.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/" aria-label="Cloud Student Portal home">
+        <span class="brand-mark" aria-hidden="true">C</span>
+        <span>Cloud Student Portal<small>Cloud Technologies Lab 9</small></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="/" aria-current="page">Home</a><a href="/register">Registration</a>
+        <a href="/students">Records</a><a href="/calculator">Calculator</a><a href="/api">REST API</a>
+      </nav>
+    </div>
+  </header>
+  <main class="page-shell">
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">CLOUD TECHNOLOGIES · LAB 9</span>
+        <h1>Learning, connected.</h1>
+        <p>A cloud-ready academic portal to manage student registrations, explore calculations and test a REST API.</p>
+        <a class="button button-light" href="/register">Register a student <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="cloud-icon">☁</div><div class="hero-chip chip-one">Flask</div><div class="hero-chip chip-two">SQLite</div></div>
+    </section>
+    <section class="section-heading">
+      <div><span class="eyebrow">YOUR WORKSPACE</span><h2>Explore the portal</h2><p>Choose a module to get started.</p></div>
+      <div class="student-count"><strong id="student-count">—</strong><span>students registered</span></div>
+    </section>
+    <section class="module-grid" aria-label="Portal modules">
+      <a class="module-card" href="/register"><span class="card-icon icon-blue">＋</span><span class="card-kicker">MODULE 01</span><h3>Student Registration</h3><p>Add a student with validated details and a unique registration number.</p><span class="card-link">Open registration <span aria-hidden="true">→</span></span></a>
+      <a class="module-card" href="/students"><span class="card-icon icon-teal">▤</span><span class="card-kicker">MODULE 02</span><h3>Student Records</h3><p>Browse registered students in a clear, easy-to-read table.</p><span class="card-link">View records <span aria-hidden="true">→</span></span></a>
+      <a class="module-card" href="/calculator"><span class="card-icon icon-violet">ƒx</span><span class="card-kicker">MODULE 03</span><h3>Cloud Calculator</h3><p>Run arithmetic operations through a calculation handled by Flask.</p><span class="card-link">Open calculator <span aria-hidden="true">→</span></span></a>
+      <a class="module-card" href="/api"><span class="card-icon icon-amber">{ }</span><span class="card-kicker">MODULE 04</span><h3>REST API Tester</h3><p>Send JSON requests to the portal and inspect real responses.</p><span class="card-link">Test the API <span aria-hidden="true">→</span></span></a>
+    </section>
+    <aside class="deployment-note"><span class="note-icon" aria-hidden="true">☁</span><div><strong>Ready for AWS EC2</strong><p>Deploy on Ubuntu with Nginx, Gunicorn, systemd and SQLite. See the README for the step-by-step guide.</p></div><a href="/api">Explore API ↗</a></aside>
+  </main>
+  <footer class="site-footer"><span>Cloud Student Portal</span><span>Built for Cloud Technologies Lab 9</span></footer>
+</body>
+</html>
